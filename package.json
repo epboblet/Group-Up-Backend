@@ -1,0 +1,27 @@
+{
+  "name": "assn5",
+  "version": "1.0.0",
+  "description": "CPI 310 Express ToDo List",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "3": "^2.1.0",
+    "bcrypt": "^5.1.1",
+    "body-parser": "^1.20.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "express": "^4.21.1",
+    "express-handlebars": "^8.0.1",
+    "fs": "^0.0.1-security",
+    "multer": "^1.4.5-lts.2",
+    "nanoid": "^5.1.5",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7",
+    "uuid": "^11.0.3"
+  }
+}
